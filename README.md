@@ -1,3 +1,9 @@
+> **Also check out Karen**
+>
+> If you like how Jarvis remembers your context and want to hand off a task you’re still figuring out, try Karen. It recalls relevant context, asks clarifying questions when needed, and uses tools to complete multi-step tasks and deliver the results.
+>
+> [Explore Karen on GitHub](https://github.com/DavidLiuXh/Karen)
+
 # 🤖 Jarvis — Your Personal AI Companion
 
 [📄 中文文档](./README_cn.md)
