@@ -1,3 +1,10 @@
+> **也来看看 Karen**
+>
+> 如果你喜欢 Jarvis 记得你的背景，也想把一个还没想清楚的任务交给 AI，可以试试 Karen。它会找回相关记忆，必要时追问，再用工具完成多步骤任务并交付结果。
+>
+> [在 GitHub 上探索 Karen](https://github.com/DavidLiuXh/Karen/blob/main/README_cn.md)
+
+
 # 🤖 Jarvis — 你的私人 AI 伙伴
 
 [📄 English Version](./README.md)
